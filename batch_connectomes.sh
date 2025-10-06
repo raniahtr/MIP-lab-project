@@ -85,9 +85,9 @@ for sdir in sub-*; do
 
   out_sift="connectome_local/sub-${sid}_SC_sift2.csv"
   out_cnts="connectome_local/sub-${sid}_SC_counts.csv"
-  wts="sub-${sid}_sift_coeffs.txt"
-  if [[ ! -f "$wts" && -n "$(ls sub-*_sift_coeffs.txt 2>/dev/null | head -n1)" ]]; then
-    wts="$(ls sub-*_sift_coeffs.txt | head -n1)"
+  wts="sub-${sid}_sift_1M.txt"
+  if [[ ! -f "$wts" && -n "$(ls sub-*_sift_1M.txt 2>/dev/null | head -n1)" ]]; then
+    wts="$(ls sub-*_sift_1M.txt | head -n1)"
   fi
 
   used=""
